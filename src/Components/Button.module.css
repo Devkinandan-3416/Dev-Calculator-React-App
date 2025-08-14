@@ -1,0 +1,28 @@
+.btnContainer{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn{
+    width: 100px;
+    height: 70px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+    font-size: x-large;
+    border: 2px solid white;
+    box-shadow: inset 0 0 5px 1px #222;
+    text-shadow: 0 0 10px white;
+    transition: all 0.3s ease;
+}
+
+.btn:active{
+    transform: scale(0.95);
+}

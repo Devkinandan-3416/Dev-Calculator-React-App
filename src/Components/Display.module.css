@@ -1,0 +1,12 @@
+.displayBox{
+    width: 85%;
+    height: 80px;
+    background-color: rgb(144, 170, 144);
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 77px;
+    padding: 0 10px;
+    text-align: right;
+    font-family: 'CalculatorFont';
+}
