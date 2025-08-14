@@ -20,5 +20,11 @@ html, body {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 1rem;
+  }
 }
